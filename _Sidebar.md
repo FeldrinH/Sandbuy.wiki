@@ -1,20 +1,20 @@
-* Game mechanics
+* Game mechanics:
   * Bailout
   * Kill money
   * Team system
 
 
-* Player commands
+* Player commands:
   * buyheldammo
 
 
-* Admin commands
+* Admin commands:
   * reloadprices 
   * setoverrideprice
   * normalizeprices
 
 
-* Admin convars
+* Admin convars:
   * sbuy_prices
   * sbuy_overrides
   * sbuy_log
